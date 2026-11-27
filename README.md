@@ -36,6 +36,7 @@
 
 | Project | What it shows |
 |---|---|
+| [linux-devops-essentials](https://github.com/vijaydevops678/linux-devops-essentials) | Linux for DevOps: 12 topics, 19 tested bash scripts and 3 projects (health monitor, server bootstrap, deploy with rollback), checked by ShellCheck in CI |
 | [pipeline-training](https://github.com/vijaydevops678/pipeline-training-) | CI/CD with GitHub Actions: hello-world, build & test, and trigger pipelines with manual inputs |
 
 ### 🏗️ Building next
