@@ -1,0 +1,50 @@
+<h1 align="center">Hi, I'm Vijay 👋</h1>
+<h3 align="center">DevOps Engineer · CI/CD · Cloud · DevSecOps</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS">
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge" alt="Azure">
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+</p>
+
+---
+
+### 🚀 About me
+
+- I automate the path from code to production: build, test, scan, deploy.
+- I work with cloud infrastructure on **AWS** and **Azure**, defined as code with **Terraform**.
+- I bring a security mindset to DevOps: scanning, secrets hygiene and hardening belong in every pipeline.
+- 🌱 Currently learning: **Kubernetes, Helm, ArgoCD (GitOps), Prometheus & Grafana**
+
+### 🛠️ Tech stack
+
+| Area | Tools |
+|---|---|
+| Cloud | AWS · Azure |
+| Infrastructure as Code | Terraform |
+| CI/CD | Jenkins · GitHub Actions |
+| Containers | Docker · Kubernetes *(learning)* |
+| OS & scripting | Linux · Bash · Go |
+| Version control | Git · GitHub |
+| Security | nmap · nikto · sqlmap · SecretFinder |
+
+### 📌 Featured work
+
+| Project | What it shows |
+|---|---|
+| [pipeline-training](https://github.com/vijaydevops678/pipeline-training-) | CI/CD with GitHub Actions: hello-world, build & test, and trigger pipelines with manual inputs |
+
+### 🏗️ Building next
+
+- [ ] End-to-end CI/CD: build → test → security scan → push to registry → deploy
+- [ ] AWS infrastructure with Terraform: VPC, EC2, load balancer, remote state
+- [ ] Kubernetes app with Helm, monitored by Prometheus & Grafana
+- [ ] DevSecOps pipeline with gitleaks, Trivy and SonarQube
+
+---
+
+<p align="center"><i>Automate everything. Secure everything. Document everything.</i></p>
