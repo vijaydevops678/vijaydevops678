@@ -36,6 +36,7 @@
 
 | Project | What it shows |
 |---|---|
+| [terraform-aws-webapp](https://github.com/vijaydevops678/terraform-aws-webapp) | AWS infrastructure as reusable Terraform modules: VPC across 2 AZs, ALB, auto-scaling EC2 running the Tasks API container, encrypted RDS PostgreSQL with the password in Secrets Manager; S3 remote state, GitHub OIDC, `terraform test` with mocked AWS, tflint and Trivy in CI |
 | [docker-app-stack](https://github.com/vijaydevops678/docker-app-stack) | Flask + PostgreSQL behind Nginx with Docker Compose: non-root, read-only containers, secrets as files, isolated networks, scaling to 3 replicas; CI/CD with tests, Trivy scanning and publishing to GHCR |
 | [linux-devops-essentials](https://github.com/vijaydevops678/linux-devops-essentials) | Linux for DevOps: 19 topics from shell basics to container internals, TLS and incident troubleshooting; 29 tested bash scripts and 3 projects, verified in CI (ShellCheck, a container OOM test, end-to-end Nginx + HTTPS) |
 | [pipeline-training](https://github.com/vijaydevops678/pipeline-training-) | CI/CD with GitHub Actions: hello-world, build & test, and trigger pipelines with manual inputs |
@@ -43,8 +44,8 @@
 ### 🏗️ Building next
 
 - [x] Containerised app with CI/CD: build → test → scan → publish ([docker-app-stack](https://github.com/vijaydevops678/docker-app-stack))
+- [x] AWS infrastructure with Terraform: VPC, load balancer, auto scaling, RDS, remote state ([terraform-aws-webapp](https://github.com/vijaydevops678/terraform-aws-webapp))
 - [ ] GitOps: deploy that image to Kubernetes automatically with ArgoCD
-- [ ] AWS infrastructure with Terraform: VPC, EC2, load balancer, remote state
 - [ ] Kubernetes app with Helm, monitored by Prometheus & Grafana
 - [ ] DevSecOps pipeline with gitleaks, Trivy and SonarQube
 
