@@ -36,12 +36,14 @@
 
 | Project | What it shows |
 |---|---|
+| [docker-app-stack](https://github.com/vijaydevops678/docker-app-stack) | Flask + PostgreSQL behind Nginx with Docker Compose: non-root, read-only containers, secrets as files, isolated networks, scaling to 3 replicas; CI/CD with tests, Trivy scanning and publishing to GHCR |
 | [linux-devops-essentials](https://github.com/vijaydevops678/linux-devops-essentials) | Linux for DevOps: 19 topics from shell basics to container internals, TLS and incident troubleshooting; 29 tested bash scripts and 3 projects, verified in CI (ShellCheck, a container OOM test, end-to-end Nginx + HTTPS) |
 | [pipeline-training](https://github.com/vijaydevops678/pipeline-training-) | CI/CD with GitHub Actions: hello-world, build & test, and trigger pipelines with manual inputs |
 
 ### 🏗️ Building next
 
-- [ ] End-to-end CI/CD: build → test → security scan → push to registry → deploy
+- [x] Containerised app with CI/CD: build → test → scan → publish ([docker-app-stack](https://github.com/vijaydevops678/docker-app-stack))
+- [ ] GitOps: deploy that image to Kubernetes automatically with ArgoCD
 - [ ] AWS infrastructure with Terraform: VPC, EC2, load balancer, remote state
 - [ ] Kubernetes app with Helm, monitored by Prometheus & Grafana
 - [ ] DevSecOps pipeline with gitleaks, Trivy and SonarQube
